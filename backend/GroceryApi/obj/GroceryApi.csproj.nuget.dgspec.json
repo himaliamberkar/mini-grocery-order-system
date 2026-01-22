@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/himali/Desktop/New Folder/backend/GroceryApi/GroceryApi.csproj": {}
+  },
+  "projects": {
+    "/home/himali/Desktop/New Folder/backend/GroceryApi/GroceryApi.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/himali/Desktop/New Folder/backend/GroceryApi/GroceryApi.csproj",
+        "projectName": "GroceryApi",
+        "projectPath": "/home/himali/Desktop/New Folder/backend/GroceryApi/GroceryApi.csproj",
+        "packagesPath": "/home/himali/.nuget/packages/",
+        "outputPath": "/home/himali/Desktop/New Folder/backend/GroceryApi/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": ["/home/himali/.nuget/NuGet/NuGet.Config"],
+        "originalTargetFrameworks": ["net8.0"],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": ["NU1605"]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.22, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.22, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.22, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
